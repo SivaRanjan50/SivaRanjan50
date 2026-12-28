@@ -6,7 +6,7 @@
 
 SQL · Python · Azure Databricks · PySpark · Power BI
 
-[Professional Portfolio](https://siva-ranjan-portfolio.onrender.com/) · [LinkedIn](https://www.linkedin.com/in/siva-ranjan-dindugala/) · [Featured Project](https://github.com/SivaRanjan50/india-startup-ecosystem-intelligence)
+[Professional Portfolio](https://siva-ranjan-portfolio.onrender.com/) · [Resume (PDF)](https://siva-ranjan-portfolio.onrender.com/assets/documents/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/siva-ranjan-dindugala/) · [Featured Project](https://github.com/SivaRanjan50/india-startup-ecosystem-intelligence)
 
 </div>
 
